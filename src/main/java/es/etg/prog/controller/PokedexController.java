@@ -18,6 +18,6 @@ public class PokedexController {
         view.mostrarMenu();
         opcion = view.leerString();
         } while (!opcion.equals(SALIR));
-        
+
     }
 }
